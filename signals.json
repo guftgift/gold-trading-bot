@@ -1,12 +1,12 @@
 {
   "last_signal": "HOLD",
-  "last_checked": "2026-11-30T10:49:59",
-  "last_price": 3686.5,
-  "last_rsi": 40.19419426259938,
-  "last_ma_fast": 3841.1699829101562,
-  "last_ma_slow": 4179.839992675781,
-  "last_ma_trend": 4409.37099609375,
-  "signal_reason": "RSI=40.2 → Neutral (อยู่ใน 35.0–65.0) | MA20 อยู่ใต้ MA100 — ยังไม่ข้าม",
+  "last_checked": "2026-12-01T18:21:45",
+  "last_price": 3626.89990234375,
+  "last_rsi": 37.09052792931924,
+  "last_ma_fast": 3822.9999755859376,
+  "last_ma_slow": 4174.764990234375,
+  "last_ma_trend": 4402.170496826172,
+  "signal_reason": "RSI=37.1 → Neutral (อยู่ใน 35.0–65.0) | MA20 อยู่ใต้ MA100 — ยังไม่ข้าม",
   "algorithm_used": "—",
   "history": [
     {
@@ -2989,7 +2989,18 @@
       "ma_trend": 4409.37,
       "reason": "RSI=40.2 → Neutral (อยู่ใน 35.0–65.0) | MA20 อยู่ใต้ MA100 — ยังไม่ข้าม",
       "algorithm": "—"
+    },
+    {
+      "date": "2026-12-01T18:21:45",
+      "signal": "HOLD",
+      "price": 3626.89990234375,
+      "rsi": 37.09,
+      "ma_fast": 3823.0,
+      "ma_slow": 4174.76,
+      "ma_trend": 4402.17,
+      "reason": "RSI=37.1 → Neutral (อยู่ใน 35.0–65.0) | MA20 อยู่ใต้ MA100 — ยังไม่ข้าม",
+      "algorithm": "—"
     }
   ],
-  "last_saved": "2026-11-30T10:49:59"
+  "last_saved": "2026-12-01T18:21:45"
 }
